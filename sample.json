@@ -1,0 +1,48 @@
+{
+  "staff": [
+    {
+      "id": "alex",
+      "status": "active"
+    },
+    {
+      "id": "morgan",
+      "status": "left"
+    },
+    {
+      "id": "casey",
+      "status": "active"
+    }
+  ],
+  "accounts": [
+    {
+      "service": "Booking diary",
+      "login": "morgan",
+      "kind": "named",
+      "owner": "morgan"
+    },
+    {
+      "service": "Business email",
+      "login": "old-reception",
+      "kind": "named",
+      "owner": "unlisted"
+    },
+    {
+      "service": "Social media",
+      "login": "shop-social",
+      "kind": "shared",
+      "owner": null
+    },
+    {
+      "service": "Booking diary",
+      "login": "alex",
+      "kind": "named",
+      "owner": "alex"
+    },
+    {
+      "service": "Payments dashboard",
+      "login": "casey",
+      "kind": "named",
+      "owner": "casey"
+    }
+  ]
+}
